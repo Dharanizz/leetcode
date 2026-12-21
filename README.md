@@ -9,4 +9,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Dharanizz/leetcode/tree/master/1422-maximum-score-after-splitting-a-string) |
+| [1732-find-the-highest-altitude](https://github.com/Dharanizz/leetcode/tree/master/1732-find-the-highest-altitude) |
+## Array
+|  |
+| ------- |
+| [1732-find-the-highest-altitude](https://github.com/Dharanizz/leetcode/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
