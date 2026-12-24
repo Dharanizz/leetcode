@@ -1,6 +1,6 @@
 class Solution {
     public int firstStableIndex(int[] nums, int k) {
-        int max=0;
+    /*    int max=0;
         int min=0;
         int diff=0;
         for(int i=0;i<nums.length;i++){
@@ -22,6 +22,28 @@ class Solution {
         int min=Integer.MAX_VALUE;
         for(int i=start;i<nums.length;i++)
             min=Math.min(nums[i],min);
-        return min;
+        return min;     */
+
+
+        int[] maxarr=new int[nums.length];
+        int[] minarr=new int[nums.length];
+        int min=Integer.MAX_VALUE;
+        int max=Integer.MIN_VALUE;
+        int n=nums.length;
+        for(int i=0;i<nums.length;i++){
+            max=Math.max(max,nums[i]);
+            maxarr[i]=max;
+        }
+        for(int i=nums.length-1;i>=0;i--){
+            min=Math.min(min,nums[i]);
+            minarr[i]=min;
+        }
+        int diff=0;
+        for(int i=0;i<nums.length;i++){
+            diff=maxarr[i]-minarr[i];
+            if(diff<=k)
+                return i;
+        }
+        return -1;
     }
 }
