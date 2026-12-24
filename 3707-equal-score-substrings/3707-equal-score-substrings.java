@@ -3,7 +3,7 @@ class Solution {
         int[] arr=new int[s.length()];
         int right=0;
         for(int i=0;i<s.length();i++){
-            arr[i]=s.charAt(i)-96;
+            arr[i]=s.charAt(i)-96;      // or use s.charAt(i)-'a'+1;
             right+=s.charAt(i)-96;
         }
         int left=0;
