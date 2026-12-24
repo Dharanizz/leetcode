@@ -11,7 +11,7 @@ class Solution {
         int min=Integer.MAX_VALUE;
         int count=0;
         for(int i=0;i<nums.size();i++){
-            for(int j=0;j<nums.size();j++){
+            for(int j=i;j<nums.size();j++){
                 length=j-i+1;
                 if(length>=l && length<=r){
                     if(i==0)
