@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Dharanizz/leetcode/tree/master/1422-maximum-score-after-splitting-a-string) |
+| [3707-equal-score-substrings](https://github.com/Dharanizz/leetcode/tree/master/3707-equal-score-substrings) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/Dharanizz/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/Dharanizz/leetcode/tree/master/3427-sum-of-variable-length-subarrays) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Dharanizz/leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3707-equal-score-substrings](https://github.com/Dharanizz/leetcode/tree/master/3707-equal-score-substrings) |
 ## Array
 |  |
 | ------- |
