@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/Dharanizz/leetcode/tree/master/1094-car-pooling) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Dharanizz/leetcode/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Dharanizz/leetcode/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Dharanizz/leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/Dharanizz/leetcode/tree/master/1094-car-pooling) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Dharanizz/leetcode/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Dharanizz/leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/Dharanizz/leetcode/tree/master/1732-find-the-highest-altitude) |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/Dharanizz/leetcode/tree/master/1094-car-pooling) |
 | [3028-ant-on-the-boundary](https://github.com/Dharanizz/leetcode/tree/master/3028-ant-on-the-boundary) |
 ## Sliding Window
 |  |
@@ -74,5 +77,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/Dharanizz/leetcode/tree/master/1094-car-pooling) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Dharanizz/leetcode/tree/master/2389-longest-subsequence-with-limited-sum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/Dharanizz/leetcode/tree/master/1094-car-pooling) |
 <!---LeetCode Topics End-->
