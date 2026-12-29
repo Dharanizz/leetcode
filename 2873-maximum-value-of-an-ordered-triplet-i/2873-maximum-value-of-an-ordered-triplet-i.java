@@ -1,15 +1,18 @@
 class Solution {
     public long maximumTripletValue(int[] nums) {
-        long max=0;
-        long temp=0;
-        for(int i=0;i<nums.length-2;i++){
-            for(int j=i+1;j<nums.length-1;j++){
-               for(int z=j+1;z<nums.length;z++){
-                    temp=(long)(nums[i]-nums[j])*nums[z];
-                    max=Math.max(max,temp);
-               }
+            long max=nums[0];
+            long diff=0;
+            long ans=0;
+            long temp1=0;
+            long temp2=0;
+            int i=1;
+            while(i<nums.length){  
+                temp2=diff*nums[i];
+                ans=Math.max(temp2,ans);
+                temp1=max-nums[i];
+                diff=Math.max(temp1,diff);
+                max=Math.max(max,nums[i++]);
             }
-        }
-        return max;
+            return ans;
     }
 }
