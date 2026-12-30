@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2848-points-that-intersect-with-cars](https://github.com/Dharanizz/leetcode/tree/master/2848-points-that-intersect-with-cars) |
 | [2873-maximum-value-of-an-ordered-triplet-i](https://github.com/Dharanizz/leetcode/tree/master/2873-maximum-value-of-an-ordered-triplet-i) |
 | [3028-ant-on-the-boundary](https://github.com/Dharanizz/leetcode/tree/master/3028-ant-on-the-boundary) |
+| [3354-make-array-elements-equal-to-zero](https://github.com/Dharanizz/leetcode/tree/master/3354-make-array-elements-equal-to-zero) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Dharanizz/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/Dharanizz/leetcode/tree/master/3427-sum-of-variable-length-subarrays) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Dharanizz/leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2848-points-that-intersect-with-cars](https://github.com/Dharanizz/leetcode/tree/master/2848-points-that-intersect-with-cars) |
 | [2873-maximum-value-of-an-ordered-triplet-i](https://github.com/Dharanizz/leetcode/tree/master/2873-maximum-value-of-an-ordered-triplet-i) |
 | [3028-ant-on-the-boundary](https://github.com/Dharanizz/leetcode/tree/master/3028-ant-on-the-boundary) |
+| [3354-make-array-elements-equal-to-zero](https://github.com/Dharanizz/leetcode/tree/master/3354-make-array-elements-equal-to-zero) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Dharanizz/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3427-sum-of-variable-length-subarrays](https://github.com/Dharanizz/leetcode/tree/master/3427-sum-of-variable-length-subarrays) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Dharanizz/leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1094-car-pooling](https://github.com/Dharanizz/leetcode/tree/master/1094-car-pooling) |
 | [3028-ant-on-the-boundary](https://github.com/Dharanizz/leetcode/tree/master/3028-ant-on-the-boundary) |
+| [3354-make-array-elements-equal-to-zero](https://github.com/Dharanizz/leetcode/tree/master/3354-make-array-elements-equal-to-zero) |
 ## Sliding Window
 |  |
 | ------- |
