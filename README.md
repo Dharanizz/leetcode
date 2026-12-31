@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Dharanizz/leetcode/tree/master/0238-product-of-array-except-self) |
 | [1094-car-pooling](https://github.com/Dharanizz/leetcode/tree/master/1094-car-pooling) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Dharanizz/leetcode/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Dharanizz/leetcode/tree/master/1422-maximum-score-after-splitting-a-string) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Dharanizz/leetcode/tree/master/0238-product-of-array-except-self) |
 | [1094-car-pooling](https://github.com/Dharanizz/leetcode/tree/master/1094-car-pooling) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Dharanizz/leetcode/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Dharanizz/leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
