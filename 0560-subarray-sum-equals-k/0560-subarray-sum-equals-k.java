@@ -10,7 +10,11 @@ class Solution {
             diff=cursum-k;
             if(map.containsKey(diff))
                 count+=map.get(diff);
-            map.put(cursum,map.getOrDefault(cursum,0)+1);
+            if(!map.containsKey(cursum))
+                map.put(cursum,1);
+            else
+                map.put(cursum,map.get(cursum)+1);
+          //  map.put(cursum,map.getOrDefault(cursum,0)+1);
         }
         return count;
     }
