@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Dharanizz/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Dharanizz/leetcode/tree/master/0238-product-of-array-except-self) |
 | [1094-car-pooling](https://github.com/Dharanizz/leetcode/tree/master/1094-car-pooling) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Dharanizz/leetcode/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Dharanizz/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Dharanizz/leetcode/tree/master/0238-product-of-array-except-self) |
 | [1094-car-pooling](https://github.com/Dharanizz/leetcode/tree/master/1094-car-pooling) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Dharanizz/leetcode/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Dharanizz/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Dharanizz/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 ## Hash Table
 |  |
@@ -82,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Dharanizz/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Dharanizz/leetcode/tree/master/2389-longest-subsequence-with-limited-sum) |
 ## Greedy
 |  |
